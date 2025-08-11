@@ -1,0 +1,104 @@
+/* Bayshore Design System Colors - Based on design.md specifications */
+
+@theme {
+  /* New Bayshore Brand Colors - Updated primary color */
+  --color-primary: #0b435b;        /* updated primary teal blue */
+  --color-secondary: #2980b9;      /* lighter blue for accents */
+  --color-accent: #e8f4f8;         /* very light blue for page backgrounds */
+  --color-text: #2c3e50;           /* dark slate for body text */
+  --color-heading: #0b435b;        /* same as primary for headings */
+  
+  /* Legacy Brand Colors (Updated with new primary) */
+  --color-brand: #0b435b;          /* Updated to match primary */
+  --color-brand-DEFAULT: #0b435b;
+  --color-brand-dark: #2980b9;     /* Updated to match secondary */
+  --color-brand-light: #e8f4f8;    /* Updated to match accent */
+  
+  /* Interactive Colors */
+  --color-interactive-DEFAULT: #0070C4;
+  --color-interactive-hover: #004F84;
+  --color-interactive-disabled: #80B7E1;
+  --color-interactive-focus: #FEBA35;
+  --color-interactive-error: #EC040B;
+  --color-interactive-error-hover: #BA0000;
+  --color-interactive-error-disabled: #F58185;
+  
+  /* Semantic Status Colors */
+  --color-info: #004A8F;
+  --color-info-DEFAULT: #004A8F;
+  --color-info-light: #AAC9E7;
+  --color-info-dark: #003B70;
+  --color-info-background: #EFF8FF;
+  
+  --color-warning: #F9CE2D;
+  --color-warning-DEFAULT: #F9CE2D;
+  --color-warning-light: #FFEAB6;
+  --color-warning-dark: #BF8D23;
+  --color-warning-background: #FFF6E5;
+  
+  --color-emergency: #DA291C;
+  --color-emergency-DEFAULT: #DA291C;
+  --color-emergency-light: #FBD1CE;
+  --color-emergency-dark: #A91A10;
+  --color-emergency-background: #FFF1F2;
+  
+  --color-success: #006F4C;
+  --color-success-DEFAULT: #006F4C;
+  --color-success-light: #CCE4DC;
+  --color-success-dark: #00563A;
+  --color-success-background: #EEF9F3;
+  
+  --color-critical: #171D23;
+  
+  /* Greyscale - design.md Section 3.1 */
+  --color-greyscale-white: #FFFFFF;
+  --color-greyscale-50: #F8F9FA;
+  --color-greyscale-100: #F1F1F1;
+  --color-greyscale-200: #DCDCDC;
+  --color-greyscale-300: #C6C6C6;
+  --color-greyscale-400: #ADADAD;
+  --color-greyscale-500: #949494;
+  --color-greyscale-600: #858585;
+  --color-greyscale-700: #666666;
+  --color-greyscale-800: #4A4A4A;
+  --color-greyscale-900: #2D2D2D;
+  --color-greyscale-black: #333333;
+  
+  /* Semantic Mapping */
+  --color-bg-surface: #FFFFFF;
+  --color-bg-elevated: #F8FAFC;
+  --color-fg-default: #0F172A;
+  --color-fg-muted: #475569;
+  --color-fg-inverse: #FFFFFF;
+  
+  --color-accent-DEFAULT: #0081A2;
+  --color-accent-hover: #006C8B;
+  
+  --color-state-info: #0EA5E9;
+  --color-state-success: #10B981;
+  --color-state-warning: #F59E0B;
+  --color-state-danger: #EF4444;
+
+  /* design.md Section 3.3 - 8px base grid system */
+  --spacing-0: 0px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 16px;
+  --spacing-4: 24px;
+  --spacing-5: 32px;
+  --spacing-6: 40px;
+  --spacing-7: 48px;
+  --spacing-8: 56px;
+  --spacing-9: 64px;
+  --spacing-10: 72px;
+  
+  /* Grid system - 24px gutters */
+  --gutter: 24px;
+  
+  /* Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1440px;
+}

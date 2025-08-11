@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "./bayshore-colors.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  
+  /* New Bayshore Brand Colors - Updated primary color */
+  --primary-colour: #0b435b;        /* updated primary teal blue */
+  --secondary-colour: #2980b9;      /* lighter blue for accents */
+  --accent-colour: #e8f4f8;         /* very light blue for page backgrounds */
+  --text-colour: #2c3e50;           /* dark slate for body text */
+  --heading-colour: #0b435b;        /* same as primary for headings */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-open-sans);
+  --font-serif: var(--font-bree-serif);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* design.md Section 3.2 - Typography Implementation */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-open-sans), sans-serif;
+}
+
+/* Display Typography - Bree Serif */
+.display-1 {
+  font-family: var(--font-bree-serif);
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 72px;
+}
+
+.display-3 {
+  font-family: var(--font-bree-serif);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 52px;
+}
+
+/* Headers - Updated Bayshore Web Standards per design.md */
+h1, .h1, .text-h1 {
+  font-family: var(--font-open-sans);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+h2, .h2, .text-h2 {
+  font-family: var(--font-open-sans);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+h3, .h3, .text-h3 {
+  font-family: var(--font-open-sans);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+h4, .h4, .text-h4 {
+  font-family: var(--font-open-sans);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+/* Utility classes for Tailwind compatibility */
+.text-logo {
+  font-family: var(--font-open-sans);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 48px;
+}
+
+/* Body Text - Open Sans Regular */
+.body-lg, .text-body-lg {
+  font-family: var(--font-open-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.body-md, p, .text-body-md {
+  font-family: var(--font-open-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+/* Caption - Open Sans Semibold */
+.caption, .text-caption {
+  font-family: var(--font-open-sans);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+/* Button Text - Open Sans Bold */
+button, .btn {
+  font-family: var(--font-open-sans);
+  font-weight: 700;
+}
+
+.btn-lg, .text-btn-lg {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.btn-sm, .text-btn-sm {
+  font-size: 14px;
+  line-height: 20px;
+}
